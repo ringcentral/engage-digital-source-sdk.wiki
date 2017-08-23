@@ -62,7 +62,7 @@ the same thing.  Contents without required fields will be ignored.
             <td>Accepted values are "man" or "woman"</td>
         </tr>
         <tr>
-            <td>custom_fields</td>
+            <td>context_data</td>
             <td>Hash</td>
             <td>A hash having the (expected) form: {'field_name' => 'value'}. The keys must be [a-zA-Z_\-].
 Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
