@@ -42,7 +42,7 @@ the same thing.  Contents without required fields will be ignored.
             <td>Supported formats: `2012-02-10`, `2012-10-01T17:18:40Z` (ISO 8601)</td>
         </tr>
         <tr>
-            <td>custom_fields</td>
+            <td>context_data</td>
             <td>Hash</td>
             <td>A hash having the (expected) form: {'field_name' => 'value'}. The keys must be [a-zA-Z_\-].
 Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
