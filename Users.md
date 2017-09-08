@@ -64,7 +64,7 @@ the same thing.  Contents without required fields will be ignored.
         <tr>
             <td>context_data</td>
             <td>Hash</td>
-            <td>A hash having the (expected) form: {'field_name' => 'value'}. The keys must be [a-zA-Z_\-].
+            <td>Data specific to the User, that will be stored in Dimelo at the identity and identity_group level. Expect a hash having the (expected) form: {'field_name' => 'value'}. The keys must be [a-zA-Z_\-].
 Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
         </tr>
     </tbody>
