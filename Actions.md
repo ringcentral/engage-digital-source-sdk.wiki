@@ -6,8 +6,8 @@ name consists of an object and an operation applied to it, eg: `messages.list`.
 Available actions are supplied in 2 contexts:
   - on the initial request, you will have to specify all possible operations
   for each object. Eg: `"messages": ["list", "create"]`
-  - for each object you will have to specify a list of actions supported by
-  that particular instance. Eg: `"actions": ["list", "create"]`
+  - for messages and private_messages we will receive you MAY specify a list of actions (and custom actions) supported by
+  that particular instance. Eg: `"actions": ["reply", "unpublish", "delete"]`
 
 The reason for this is so that we know all implemented features for a specific
 collection, while being able to allow you to say when a particular action
