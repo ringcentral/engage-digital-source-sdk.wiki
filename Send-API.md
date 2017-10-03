@@ -34,7 +34,7 @@ As the Polling method, the send API allows you to implement actions progressivel
 - `params` key content depends to the action and resource type.
 - If the request runs smoothly, the response should be a HTTP 200 with `ok` as body. Otherwise consult the [Errors](#errors) section.
 
-#Actions details
+# Actions details
 
 This section lists the parameters you must send for all actions and specifies what we return in the response.
 
