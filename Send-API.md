@@ -89,6 +89,34 @@ Although we don't show it here for brevity reasons, don't forget that all reques
     </tbody>
 </table>
 
+## Supported actions
+<table>
+    <thead>
+        <tr>
+            <th>Resource</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+            <tr>
+            <td>Messages</td>
+            <td>create</td>
+        </tr>
+        <tr>
+            <td>Private messages</td>
+            <td>create</td>
+        </tr>
+        <tr>
+            <td>Threads</td>
+            <td>create</td>
+        </tr>
+        <tr>
+            <td>Users</td>
+            <td>create</td>
+        </tr>
+    </tbody>
+</table>
+
 ## Create
 
 *Request*
@@ -111,8 +139,6 @@ Although we don't show it here for brevity reasons, don't forget that all reques
 ```json
 ok
 ```
-
-**Note:** At the moment, only the `create` action is supported by the Send API.
 
 ## Rate limits
 
