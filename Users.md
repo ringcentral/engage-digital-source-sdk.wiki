@@ -42,6 +42,16 @@ the same thing.  Contents without required fields will be ignored.
             <td>confirmed email of the user, can be used to send email PM if no PM mechanism is supported</td>
         </tr>
         <tr>
+            <td>home_phone</td>
+            <td>String</td>
+            <td>home phone number</td>
+        </tr>
+        <tr>
+            <td>mobile_phone</td>
+            <td>String</td>
+            <td>mobile phone number</td>
+        </tr>
+        <tr>
             <td>created_at</td>
             <td>DateTime</td>
             <td><em>Required</em> Supported formats: `2012-02-10`, `2012-10-01T17:18:40Z` (ISO 8601)</td>
