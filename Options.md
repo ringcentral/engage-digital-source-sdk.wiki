@@ -33,3 +33,42 @@ What will change:
 - only the `threads.show` and `threads.list` will actions will be valid for
   threads, all others will be ignored.
 
+## messages.text
+
+Allow messages body to be text formatted.
+
+**Note:** You can specify multiple formats at a time, like this:
+
+```json
+{
+    ...
+    "options": ["messages.text", "messages.html"],
+    ...
+}
+```
+
+## messages.html
+
+Allow messages body to be html formatted.
+
+This is the **default** format when format is not specified in the options.
+
+## private_messages.text
+
+Allow private messages body to be text formatted.
+
+## private_messages.html
+
+Allow private messages body to be html formatted.
+
+This is the **default** format when format is not specified in the options.
+
+## threads.text
+
+Allow threads body to be text formatted.
+
+## threads.html
+
+Allow threads body to be html formatted.
+
+This is the **default** format when format is not specified in the options.
