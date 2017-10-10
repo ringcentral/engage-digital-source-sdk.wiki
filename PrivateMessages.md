@@ -138,6 +138,11 @@ When we post a private message, we'll send the following attributes:
             <td>Example: `2012-10-01T17:18:40Z`</td>
         </tr>
         <tr>
+            <td>format</td>
+            <td>string</td>
+            <td>Example: "html"</td>
+        </tr>
+        <tr>
             <td>id</td>
             <td>String</td>
             <td></td>
