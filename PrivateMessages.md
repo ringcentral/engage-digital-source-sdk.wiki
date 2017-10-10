@@ -56,6 +56,11 @@ Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
             <td>A full URI where anyone can see the specific comment</td>
         </tr>
         <tr>
+            <td>format</td>
+            <td>String</td>
+            <td>html or text. Default on html if not specified</td>
+        </tr>
+        <tr>
             <td>latitude</td>
             <td>Float</td>
             <td>Example: -74.044642</td>
