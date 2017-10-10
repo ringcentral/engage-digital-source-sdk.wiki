@@ -25,6 +25,7 @@ As the Polling method, the send API allows you to implement actions progressivel
       "screenname": "John Doe"
     },
     "body": "Awesome post !",
+    "format": "text",
     "thread_id": "42"
   }
 }
