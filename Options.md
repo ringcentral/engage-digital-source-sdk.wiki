@@ -72,3 +72,7 @@ Allow threads body to be text formatted.
 Allow threads body to be html formatted.
 
 This is the **default** format when format is not specified in the options.
+
+## view.messaging
+
+Enable the messaging view in Dimelo Digital. Can be used with **only with one resource enabled** (messages or private_messages) and with **text only**.
