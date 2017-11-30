@@ -74,7 +74,7 @@ We'll always retry to send the message after a message level error. If you want 
 {
     "action": "messages.create",
     "params": {
-        "id": "1",
+        "author_id": "1",
         "body": "Hello world!",
         ...
     }
