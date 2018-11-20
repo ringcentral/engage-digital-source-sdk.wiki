@@ -76,3 +76,15 @@ This is the **default** format when format is not specified in the options.
 ## view.messaging
 
 Enable the messaging view in Dimelo Digital. Can be used with **only with one resource enabled** (messages or private_messages) and with **text only**.
+
+## messages.attachments
+
+Enable the message composition with attachments in Dimelo Digital.
+
+## private_messages.attachments
+
+Enable the private message composition with attachments in Dimelo Digital.
+
+## threads.attachments
+
+Enable the thread composition with attachments in Dimelo Digital.
