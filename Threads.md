@@ -53,16 +53,6 @@ Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
             <td>html or text. Default on html if not specified</td>
         </tr>
         <tr>
-            <td>latitude</td>
-            <td>Float</td>
-            <td>Example: `-74.044642`</td>
-        </tr>
-        <tr>
-            <td>longitude</td>
-            <td>Float</td>
-            <td>Example: `40.689060`</td>
-        </tr>
-        <tr>
             <td>id</td>
             <td>String</td>
             <td><em>Required</em></td>
