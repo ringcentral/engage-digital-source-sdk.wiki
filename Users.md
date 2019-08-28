@@ -14,7 +14,7 @@ the same thing.  Contents without required fields will be ignored.
         <tr>
             <td>id</td>
             <td>String</td>
-            <td><em>Required, ID of the author on the third party system (yours). User with the same ID will be considered to be the same identity in Dimelo Digital</em></td>
+            <td><em>Required, ID of the author on the third party system (yours). User with the same ID will be considered to be the same identity in Engage Digital</em></td>
         </tr>
         <tr>
             <td>firstname</td>
@@ -64,7 +64,7 @@ the same thing.  Contents without required fields will be ignored.
         <tr>
             <td>puppetizable</td>
             <td>Boolean</td>
-            <td>Whether Dimelo Digital can use this user as identity to create message. False by default</td>
+            <td>Whether Engage Digital can use this user as identity to create message. False by default</td>
         </tr>
         <tr>
             <td>gender</td>
@@ -74,7 +74,7 @@ the same thing.  Contents without required fields will be ignored.
         <tr>
             <td>context_data</td>
             <td>Hash</td>
-            <td>Data specific to the User, that will be stored in Dimelo at the identity and identity_group level. Expect a hash having the (expected) form: {'field_name' => 'value'}. The keys must be [a-zA-Z_\-].
+            <td>Data specific to the User, that will be stored in Engage Digital at the identity and identity_group level. Expect a hash having the (expected) form: {'field_name' => 'value'}. The keys must be [a-zA-Z_\-].
 Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
         </tr>
     </tbody>
