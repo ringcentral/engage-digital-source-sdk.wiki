@@ -227,7 +227,7 @@ before giving up.
 
 ## reply
 
-The reply action is used internally into Dimelo Digital by displaying the reply button or not, if the call to `implementation.info` returns a `reply` action for a collection, then we can only reply to contents of that collection that also have `reply` in their own actions. **You will never receive a request with that action.**
+The reply action is used internally into Engage Digital by displaying the reply button or not, if the call to `implementation.info` returns a `reply` action for a collection, then we can only reply to contents of that collection that also have `reply` in their own actions. **You will never receive a request with that action.**
 
 ## Custom actions
 
