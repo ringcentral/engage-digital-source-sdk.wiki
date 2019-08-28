@@ -22,7 +22,7 @@ on `in_reply_to`.
         <tr>
             <td>attachments</td>
             <td>Array</td>
-            <td><em>Required unless body is present.</em> An array of objects containing the url or a base64 content and the associated filename for each attachment**. Example: `[{ "url": "https://www.dimelo.com/brand.png" }]` or `[{ "content": "iVBORw0KGgoAAAANSUhEUgAAAfUAAAH2CAIAAAD", "filename": "master.jpg" }]`</td>
+            <td><em>Required unless body is present.</em> An array of objects containing the url or a base64 content and the associated filename for each attachment**. Example: `[{ "url": "https://www.ringcentral.com/brand.png" }]` or `[{ "content": "iVBORw0KGgoAAAANSUhEUgAAAfUAAAH2CAIAAAD", "filename": "master.jpg" }]`</td>
         </tr>
         <tr>
             <td>author</td>
@@ -88,7 +88,7 @@ Example: `{"country": "Germany", "age": "34", "fruits": ["Apple", "Pear"]}`</td>
     </tbody>
 </table>
 
-** For .mp4 attachments you can disambiguate the type ("audio" or "video") by specifying it in the object. Example: `{ "url": "https://www.dimelo.com/song.mp4", "type": "audio" }`
+** For .mp4 attachments you can disambiguate the type ("audio" or "video") by specifying it in the object. Example: `{ "url": "https://www.ringcentral.com/song.mp4", "type": "audio" }`
 
 
 When we post a private message, we'll send the following attributes:
@@ -105,7 +105,7 @@ When we post a private message, we'll send the following attributes:
        <tr>
             <td>attachments</td>
             <td>Array</td>
-            <td>Example: `[{ "url": "https://www.dimelo.com/brand.png", type: "image" }]`</td>
+            <td>Example: `[{ "url": "https://www.ringcentral.com/brand.png", type: "image" }]`</td>
         </tr>
         <tr>
             <td>author_id</td>
