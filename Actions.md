@@ -23,7 +23,7 @@ it would be better to read this page first.
 
 There are a few operations which have a predefined meaning, in the sense that
 we expect a certain behavior to occur. These actions have a standard flow
-within Dimelo Digital and a specific interface change will occur (eg. the content will
+within Engage Digital and a specific interface change will occur (eg. the content will
 disappear for a `delete` action). The standard actions are:
 
     create
