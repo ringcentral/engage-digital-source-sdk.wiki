@@ -11,7 +11,7 @@ As the Polling method, the send API allows you to implement actions progressivel
 ## Workflow
 - Each time that we receive a call to the `/realtime/sdk/:source_id` endpoint we will look at the content of your query to determine that it's well prepared.
 - The `source_id` url parameter must be filled with the Engage Digital source id that you target.
-- For security reasons, the request body must always be signed as described [here][signature].
+- For security reasons, the request body must always be signed as described [[here|Request-Response]].
 - The request body must be [JSON][json] encoded and look like this:
 ```json
 {
@@ -222,13 +222,6 @@ end
 
 puts "#{response.status}: #{response.body}"
 ```
-[polling]: [[Polling]]
-[implementation_info]: [[Polling]]
-[signature]: [[Request-Response]]
 [json]: https://en.wikipedia.org/wiki/JSON
 [hmac]: http://en.wikipedia.org/wiki/HMAC 
 [sha_512]: http://en.wikipedia.org/wiki/SHA-2
-[message_format]: [[Messages]]
-[private_message_format]: [[PrivateMessages]]
-[thread_format]: [[Threads]]
-[user_format]: [[Users]]
