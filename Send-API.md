@@ -1,16 +1,16 @@
 # Modus operandi
 
-The Send API allows you to send contents instantly to Dimelo Digital. It's purpose is to build a near realtime API when the third party to be connected can support it. This API is optional and is a way to mitigate the slow import (~2 min) of the [polling approach][polling].
+The Send API allows you to send contents instantly to Engage Digital. It's purpose is to build a near realtime API when the third party to be connected can support it. This API is optional and is a way to mitigate the slow import (~2 min) of the [polling approach][polling].
 
 ## Requirements
 
-To use the send API, you must define what actions can be processed by Dimelo Digital. Use the [polling method][polling] to define them in response of the `implementation.info` action (more informations [here][implementation_info]).
+To use the send API, you must define what actions can be processed by Engage Digital. Use the [polling method][polling] to define them in response of the `implementation.info` action (more informations [here][implementation_info]).
 
 As the Polling method, the send API allows you to implement actions progressively.
 
 ## Workflow
 - Each time that we receive a call to the `/realtime/sdk/:source_id` endpoint we will look at the content of your query to determine that it's well prepared.
-- The `source_id` url parameter must be filled with the Dimelo Digital source id that you target.
+- The `source_id` url parameter must be filled with the Engage Digital source id that you target.
 - For security reasons, the request body must always be signed as described [here][signature].
 - The request body must be [JSON][json] encoded and look like this:
 ```json
@@ -70,12 +70,12 @@ Although we don't show it here for brevity reasons, don't forget that all reques
         <tr>
             <td>Source not found</td>
             <td>422</td>
-            <td>The source_id does not exist in Dimelo Digital.</td>
+            <td>The source_id does not exist in Engage Digital.</td>
         </tr>
         <tr>
             <td>Invalid signature</td>
             <td>422</td>
-            <td>The signature header is invalid, don't forget to <a href="https://github.com/dimelo/sdk/wiki/Request-Response">sign</a> your body request.</td>
+            <td>The signature header is invalid, don't forget to sign (cf [[Request-Response]]) your body request.</td>
         </tr>
         <tr>
             <td>Invalid action</td>
@@ -222,13 +222,13 @@ end
 
 puts "#{response.status}: #{response.body}"
 ```
-[polling]: https://github.com/dimelo/sdk/wiki/Polling
-[implementation_info]: https://github.com/dimelo/sdk/wiki/Polling#implementationinfo
-[signature]: https://github.com/dimelo/sdk/wiki/Request-Response#request--response
+[polling]: [[Polling]]
+[implementation_info]: [[Polling]]
+[signature]: [[Request-Response]]
 [json]: https://en.wikipedia.org/wiki/JSON
 [hmac]: http://en.wikipedia.org/wiki/HMAC 
 [sha_512]: http://en.wikipedia.org/wiki/SHA-2
-[message_format]: https://github.com/dimelo/sdk/wiki/Messages
-[private_message_format]: https://github.com/dimelo/sdk/wiki/PrivateMessages
-[thread_format]: https://github.com/dimelo/sdk/wiki/Threads
-[user_format]: https://github.com/dimelo/sdk/wiki/Users
+[message_format]: [[Messages]]
+[private_message_format]: [[PrivateMessages]]
+[thread_format]: [[Threads]]
+[user_format]: [[Users]]
