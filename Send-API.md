@@ -1,10 +1,10 @@
 # Modus operandi
 
-The Send API allows you to send contents instantly to Engage Digital. It's purpose is to build a near realtime API when the third party to be connected can support it. This API is optional and is a way to mitigate the slow import (~2 min) of the [polling approach][polling].
+The Send API allows you to send contents instantly to Engage Digital. It's purpose is to build a near realtime API when the third party to be connected can support it. This API is optional and is a way to mitigate the slow import (~2 min) of the [[polling approach|polling]].
 
 ## Requirements
 
-To use the send API, you must define what actions can be processed by Engage Digital. Use the [polling method][polling] to define them in response of the `implementation.info` action (more informations [here][implementation_info]).
+To use the send API, you must define what actions can be processed by Engage Digital. Use the [[polling method|polling]] to define them in response of the `implementation.info` action (more informations [[here|implementation_info]]).
 
 As the Polling method, the send API allows you to implement actions progressively.
 
