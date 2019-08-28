@@ -2,7 +2,7 @@
 
 The basic principle of the polling method is to call a defined URL periodically in order to fetch new
 data from your application and send new data created on our side.  This
-periodic polling ensures that content is synchronized between Dimelo Digital and your
+periodic polling ensures that content is synchronized between Engage Digital and your
 platform, ensuring we offer a coherent and cohesive view of the data to both
 support agents and clients.
 Currently we will crawl at a rate of about 2 minute intervals (but it can take
@@ -305,7 +305,7 @@ before giving up.
 
 ## reply
 
-The reply action is used internally into Dimelo Digital by displaying the reply button or not, if the call to `implementation.info` returns a `reply` action for a collection, then we can only reply to contents of that collection that also have `reply` in their own actions. **You will never receive a request with that action.**
+The reply action is used internally into Engage Digital by displaying the reply button or not, if the call to `implementation.info` returns a `reply` action for a collection, then we can only reply to contents of that collection that also have `reply` in their own actions. **You will never receive a request with that action.**
 
 ## Custom actions
 
