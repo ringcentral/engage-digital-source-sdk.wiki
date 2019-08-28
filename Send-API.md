@@ -4,7 +4,7 @@ The Send API allows you to send contents instantly to Engage Digital. It's purpo
 
 ## Requirements
 
-To use the send API, you must define what actions can be processed by Engage Digital. Use the [[polling method|polling]] to define them in response of the `implementation.info` action (more informations [[here|implementation_info]]).
+To use the send API, you must define what actions can be processed by Engage Digital. Use the [[polling method|polling]] to define them in response of the `implementation.info` action (more informations [[here|polling]]).
 
 As the Polling method, the send API allows you to implement actions progressively.
 
