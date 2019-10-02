@@ -28,7 +28,8 @@ Optional message explaining the error
 
 For any received message, you can return an error:
 
-*Response*
+_Response_
+
 ```json
 {
   "error": {
@@ -41,17 +42,20 @@ For any received message, you can return an error:
 We'll always retry to send the message after a message level error. If you want to skip the content and stop the auto retry, set the `fatal` value to `true`.
 
 <a name="implementation.info"></a>
+
 ## implementation.info
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "implementation.info",
-    "time": "2012-10-01T17:18:40Z"
+  "action": "implementation.info",
+  "time": "2012-10-01T17:18:40Z"
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "objects": {
@@ -69,7 +73,8 @@ We'll always retry to send the message after a message level error. If you want 
 
 ## create
 
-*Request*
+_Request_
+
 ```json
 {
     "action": "messages.create",
@@ -81,7 +86,8 @@ We'll always retry to send the message after a message level error. If you want 
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "id": "1",
@@ -90,22 +96,23 @@ We'll always retry to send the message after a message level error. If you want 
 }
 ```
 
-Right now we'll try to create a content 3 times, if anything goes wrong, before
-giving up.
+Right now we'll try to create a content 3 times, if anything goes wrong, before giving up.
 
 ## delete
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "messages.delete",
-    "params": {
-        "id": "1"
-    }
+  "action": "messages.delete",
+  "params": {
+    "id": "1"
+  }
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "id": "1",
@@ -114,8 +121,7 @@ giving up.
 }
 ```
 
-Right now we'll try to destroy a content 3 times, if anything goes wrong, before
-giving up.
+Right now we'll try to destroy a content 3 times, if anything goes wrong, before giving up.
 
 ## list
 
@@ -129,17 +135,19 @@ If you are limiting the number of contents, you must return the **oldest** ones 
 
 **Results must be ordered in descending order**. So we know which content is the last to give as `since_id` for the next calls (IDs are not necessarily ascending)
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "messages.list",
-    "params": {
-        "since_id": "1",
-    }
+  "action": "messages.list",
+  "params": {
+    "since_id": "1"
+  }
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 [
     {
@@ -158,17 +166,19 @@ If you are limiting the number of contents, you must return the **oldest** ones 
 
 ## publish
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "messages.publish",
-    "params": {
-        "id": "1"
-    }
+  "action": "messages.publish",
+  "params": {
+    "id": "1"
+  }
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "id": "1",
@@ -177,22 +187,23 @@ If you are limiting the number of contents, you must return the **oldest** ones 
 }
 ```
 
-Right now we'll try to publish a content 3 times, if anything goes wrong, before
-giving up.
+Right now we'll try to publish a content 3 times, if anything goes wrong, before giving up.
 
 ## show
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "messages.show",
-    "params": {
-        "id": "1",
-    }
+  "action": "messages.show",
+  "params": {
+    "id": "1"
+  }
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "id": "1",
@@ -203,17 +214,19 @@ giving up.
 
 ## unpublish
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "messages.unpublish",
-    "params": {
-        "id": "1"
-    }
+  "action": "messages.unpublish",
+  "params": {
+    "id": "1"
+  }
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "id": "1",
@@ -222,8 +235,7 @@ giving up.
 }
 ```
 
-Right now we'll try to unpublish a content 3 times, if anything goes wrong,
-before giving up.
+Right now we'll try to unpublish a content 3 times, if anything goes wrong, before giving up.
 
 ## reply
 
@@ -235,18 +247,20 @@ All non-standard actions will receive the same parameters: the content id and
 the id of the user who performed the action. The response will have to show
 the entire content so we can process all the changes that occured.
 
-*Request*
+_Request_
+
 ```json
 {
-    "action": "messages.example",
-    "params": {
-        "id": "1",
-        "user_id": "1"
-    }
+  "action": "messages.example",
+  "params": {
+    "id": "1",
+    "user_id": "1"
+  }
 }
 ```
 
-*Response*
+_Response_
+
 ```json
 {
     "id": "1",

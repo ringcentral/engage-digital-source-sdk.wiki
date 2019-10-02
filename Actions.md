@@ -1,13 +1,12 @@
 # Actions
 
-All requests we send specify an `action` with optional parameters. The action
-name consists of an object and an operation applied to it, eg: `messages.list`.
+All requests we send specify an `action` with optional parameters. The action name consists of an object and an operation applied to it, eg: `messages.list`.
 
 Available actions are supplied in 2 contexts:
-  - on the initial request, you will have to specify all possible operations
+
+- on the initial request, you will have to specify all possible operations
   for each object. Eg: `"messages": ["list", "create"]`
-  - for messages and private_messages we will receive you MAY specify a list of actions (and custom actions) supported by
-  that particular instance. Eg: `"actions": ["reply", "unpublish", "delete"]`
+- for messages and private_messages we will receive you **may** specify a list of actions (and custom actions) supported by that particular instance. Eg: `"actions": ["reply", "unpublish", "delete"]`
 
 The reason for this is so that we know all implemented features for a specific
 collection, while being able to allow you to say when a particular action
@@ -69,6 +68,6 @@ A valid implementation has to implement at least these actions:
 `implementation.info` is initial action we send to discover the capabilities
 of your implementation.
 
-`list` and `show` are mandatory for each object that you implement. This means
+`list` and `show` are **mandatory** for each object that you implement. This means
 having a definition like: `"messages": ["list", "create"]` in the response to
 `implementation.info` is invalid because `show` is missing.

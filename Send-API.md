@@ -9,10 +9,12 @@ To use the send API, you must define what actions can be processed by Engage Dig
 As the Polling method, the send API allows you to implement actions progressively.
 
 ## Workflow
+
 - Each time that we receive a call to the `/realtime/sdk/:source_id` endpoint we will look at the content of your query to determine that it's well prepared.
 - The `source_id` url parameter must be filled with the Engage Digital source id that you target.
 - For security reasons, the request body must always be signed as described [[here|Request-Response]].
 - The request body must be [JSON][json] encoded and look like this:
+
 ```json
 {
   "action": "messages.create",
@@ -21,7 +23,7 @@ As the Polling method, the send API allows you to implement actions progressivel
     "actions": ["reply", "show", "list"],
     "author": {
       "id": "666",
-      "created_at": "06/11/2017",
+      "created_at": "07/11/2019",
       "screenname": "John Doe"
     },
     "body": "Awesome post !",
@@ -30,6 +32,7 @@ As the Polling method, the send API allows you to implement actions progressivel
   }
 }
 ```
+
 - `action` and `params` keys are mandatory.
 - `action` key defines the action that you want to perform on which resource type.
 - `params` key content depends to the action and resource type.
@@ -91,6 +94,7 @@ Although we don't show it here for brevity reasons, don't forget that all reques
 </table>
 
 ## Supported actions
+
 <table>
     <thead>
         <tr>
@@ -120,7 +124,8 @@ Although we don't show it here for brevity reasons, don't forget that all reques
 
 ## Create
 
-*Request*
+_Request_
+
 ```json
 {
   "action": "messages.create",
@@ -136,7 +141,9 @@ Although we don't show it here for brevity reasons, don't forget that all reques
   }
 }
 ```
-*Response*
+
+_Response_
+
 ```json
 ok
 ```
@@ -190,6 +197,7 @@ echo "{$http_code}: {$response}\n";
 ```
 
 ### Example ruby code
+
 ```ruby
 require 'faraday'
 require 'openssl'
@@ -222,6 +230,7 @@ end
 
 puts "#{response.status}: #{response.body}"
 ```
+
 [json]: https://en.wikipedia.org/wiki/JSON
-[hmac]: http://en.wikipedia.org/wiki/HMAC 
+[hmac]: http://en.wikipedia.org/wiki/HMAC
 [sha_512]: http://en.wikipedia.org/wiki/SHA-2

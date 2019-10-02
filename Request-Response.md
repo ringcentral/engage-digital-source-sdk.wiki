@@ -8,8 +8,7 @@ body and a hex encoded [HMAC][hmac] [SHA-512][sha_512] signature of this body
 sent as a header.
 
 Please bear in mind that we encode and process content using only UTF-8. Also,
-all dates and timestamps are expressed and parsed using the [ISO 8601][iso8601]
-format.
+all dates and timestamps are expressed and parsed using the [ISO 8601][iso8601] format.
 
 ## Request format
 
@@ -19,11 +18,11 @@ when we made the request. Here is an example of the aforementioned object:
 
 ```json
 {
-    "action": "messages.list",
-    "params": {
-        "since_id": "2523423"
-    },
-    "time": "2012-10-01T17:18:40Z"
+  "action": "messages.list",
+  "params": {
+    "since_id": "2523423"
+  },
+  "time": "2012-10-01T17:18:40Z"
 }
 ```
 
@@ -41,6 +40,7 @@ using an HTTPS channel.
 ## Response format
 
 When interpreting the response we will take into account 3 things:
+
 - [HTTP status code][status_codes]: anything else outside the `2xx` is
   considered an error.
 - response body: we expect a JSON object, with a specific structure for
@@ -49,13 +49,14 @@ When interpreting the response we will take into account 3 things:
   [HMAC][hmac] [SHA-512][sha_512] signature for the response body.
 
 <a name="example"></a>
+
 ## Complete example
 
 Below we have written an example for handling an initial request sent by
 the SDK. The request body will be:
 
 ```json
-{"action":"implementation.info","time":"2012-10-01T17:18:40Z"}
+{ "action": "implementation.info", "time": "2012-10-01T17:18:40Z" }
 ```
 
 and the request signature header (see the example for the secret key):
@@ -161,7 +162,7 @@ expected_signature = sign_string(request_body)
 if signature != expected_signature
     raise 'Invalid signature'
 
-request = ActiveSupport::JSON.decode request_body 
+request = ActiveSupport::JSON.decode request_body
 action  = request['action']
 
 case action
@@ -174,6 +175,6 @@ end
 ```
 
 [status_codes]: http://en.wikipedia.org/wiki/List_of_HTTP_status_codes
-[hmac]: http://en.wikipedia.org/wiki/HMAC 
+[hmac]: http://en.wikipedia.org/wiki/HMAC
 [sha_512]: http://en.wikipedia.org/wiki/SHA-2
 [iso8601]: http://en.wikipedia.org/wiki/ISO_8601
