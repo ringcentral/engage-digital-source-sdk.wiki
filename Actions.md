@@ -59,9 +59,3 @@ A valid implementation has to implement at least these actions:
 of your implementation.
 
 `list` and `show` are **mandatory** for each object that you implement. This means having a definition like: `"messages": ["list", "create"]` in the response to `implementation.info` is invalid because `show` is missing.
-
-### Special case
-
-#### Reply
-
-You don't need to implement `reply` action to reply to a content. But if you did, you need to follow [[this instructions|Actions-details#reply]]
