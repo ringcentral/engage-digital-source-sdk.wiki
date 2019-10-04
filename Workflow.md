@@ -1,16 +1,15 @@
 ## Introduction
 
-La source SDK offre deux principes de fonctionnement:
-The SDK source offer two fonctionnemnt types:
+The SDK source offers two working types:
 
 1. [[Polling]]&nbsp;(**mandatory**)
 2. [[Send API|Send-API]] (not mandatory)
 
-Polling is the basic principle and **have to** be realised to validate the implementation of the SDK source. If his synchronisation failed, you will not be able to send or receive a payload.
+Polling is the basic principle and **have to** be implemented. If the synchronisation fails, you will not be able to send or receive messages.
 
-Send API allow to send `actions` whenever. You gain in responsiveness and you not have to wait the polling request to import messages in RCED console.
+Send API allow to send `actions` in realtime. You gain in responsiveness and you do not have to wait the polling request to import messages in RCED console.
 
-The two methods are avalaible and it's possible to use it together, or not.
+The two methods are avalaible and it's possible to use them together, or not.
 
 ## Exemple
 

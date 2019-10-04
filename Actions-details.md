@@ -79,7 +79,7 @@ _Request_
 {
     "action": "messages.create",
     "params": {
-        "author_id": "1",
+        "id": "1",
         "body": "Hello world!",
         ...
     }
@@ -243,7 +243,7 @@ The reply action is used internally into Engage Digital by displaying the reply 
 **You will never receive a request with that action.**
 
 > You don't need to implement `reply` action to reply to a content. You can create any message with the `message.create` action.
-> Reply action is used to respond to a specific message
+> Reply action is used to respond to a **specific message**
 
 ## Custom actions
 
