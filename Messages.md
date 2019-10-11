@@ -22,14 +22,15 @@ the same thing. Contents without required fields will be ignored.
 \*\* For .mp4 attachments you can disambiguate the type ("audio" or "video") by specifying it in the object. Example: `{ "url": "https://www.ringcentral.com/song.mp4", "type": "audio" }`
 
 When we post a message, we'll send the following attributes:
-| Name | Type | Description |
-|:-------------:|:-------------:| ----- |  
-|attachments|Array|Example: `[{ "url": "https://www.ringcentral.com/brand.png", type: "image" }]`|
-|author_id|String||
-|body|String||
-|categories|Array||
-|created_at|DateTime|Example: `2012-10-01T17:18:40Z`|
-|format|string|Example: "text"|
-|in_reply_to_id|String||
-|thread_id|String|Unless the `messages.unthreaded` option is set|
-|updated_at|DateTime|Example: `2012-10-01T17:18:40Z`|
+
+|      Name      |   Type   | Description                                                                    |
+| :------------: | :------: | ------------------------------------------------------------------------------ |
+|  attachments   |  Array   | Example: `[{ "url": "https://www.ringcentral.com/brand.png", type: "image" }]` |
+|   author_id    |  String  |                                                                                |
+|      body      |  String  |                                                                                |
+|   categories   |  Array   |                                                                                |
+|   created_at   | DateTime | Example: `2012-10-01T17:18:40Z`                                                |
+|     format     |  string  | Example: "text"                                                                |
+| in_reply_to_id |  String  |                                                                                |
+|   thread_id    |  String  | Unless the `messages.unthreaded` option is set                                 |
+|   updated_at   | DateTime | Example: `2012-10-01T17:18:40Z`                                                |
