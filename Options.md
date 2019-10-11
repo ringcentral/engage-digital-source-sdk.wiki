@@ -53,6 +53,8 @@ Allow messages body to be html formatted.
 
 This is the **default** format when format is not specified in the options.
 
+**Note**: JS and CSS are sanitized.
+
 ## private_messages.text
 
 Allow private messages body to be text formatted.
@@ -63,6 +65,8 @@ Allow private messages body to be html formatted.
 
 This is the **default** format when format is not specified in the options.
 
+**Note**: JS and CSS are sanitized.
+
 ## threads.text
 
 Allow threads body to be text formatted.
@@ -72,6 +76,8 @@ Allow threads body to be text formatted.
 Allow threads body to be html formatted.
 
 This is the **default** format when format is not specified in the options.
+
+**Note**: JS and CSS are sanitized.
 
 ## view.messaging
 
