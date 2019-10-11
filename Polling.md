@@ -9,7 +9,7 @@ features (see [Workflow](#workflow) below). Thus, you can start by implementing 
 ## Workflow
 
 - Each time we **start** a synchronization run we will send an initial
-  [[`implementation.info`|Actions-details]] action to query the capabilities of the implementation.
+  [[implementation.info|Actions-details]] action to query the capabilities of the implementation.
 - We look at the response and determine how to proceed depending on the
   response. Let's say for this example that the implementation info response looks like this:
 
