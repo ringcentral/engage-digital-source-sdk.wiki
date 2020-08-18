@@ -36,6 +36,6 @@ When we post a private message, we'll send the following attributes:
 |       id       |  String  |
 | in_reply_to_id |  String  |
 |       ip       |  String  |
-| sender_name    |  String  | Example: "Ms. Fiora Dupont from RingCentral, Inc."                             |
+| sender_name    |  String  | Example: "Jane from RingCentral"                             |
 |  recipient_id  |  String  |
 |   updated_at   | DateTime | Example: `2012-10-01T17:18:40Z`                                                |
