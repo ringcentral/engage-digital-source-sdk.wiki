@@ -27,6 +27,6 @@ When we post a thread, we'll send the following attributes:
 | created_at | DateTime | Example: `2012-10-01T17:18:40Z` |
 |   format   |  string  | Example: "text"                 |
 |     id     |  String  |
-| sender_name|  String  | Example: "Ms. Fiora Dupont from RingCentral, Inc."     |
+| sender_name|  String  | Example: "Jane from RingCentral"     |
 |   title    |  String  |
 | updated_at | DateTime | Example: `2012-10-01T17:18:40Z` |
