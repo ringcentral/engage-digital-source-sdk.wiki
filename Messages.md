@@ -32,6 +32,6 @@ When we post a message, we'll send the following attributes:
 |   created_at   | DateTime | Example: `2012-10-01T17:18:40Z`                                                |
 |     format     |  string  | Example: "text"                                                                |
 | in_reply_to_id |  String  |                                                                                |
-| sender_name    |  String  |Example: "Ms. Fiora Dupont from RingCentral, Inc."                              |
+| sender_name    |  String  |Example: "Jane from RingCentral"                              |
 |   thread_id    |  String  | Unless the `messages.unthreaded` option is set                                 |
 |   updated_at   | DateTime | Example: `2012-10-01T17:18:40Z`                                                |
