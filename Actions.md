@@ -49,13 +49,10 @@ Instance level actions should be specified in both the implementation info and f
 
 ## Mandatory vs Optional
 
-A valid implementation has to implement at least these actions:
+A valid implementation has to implement at least the following action:
 
     implementation.info
-    object.list
-    object.show
 
-`implementation.info` is initial action we send to discover the capabilities
-of your implementation.
+`implementation.info` is initial action we send to discover the capabilities of your implementation.
 
-`list` and `show` are **mandatory** for each object that you implement. This means having a definition like: `"messages": ["list", "create"]` in the response to `implementation.info` is invalid because `show` is missing.
+`list` is **expected** for each object that you want to update via [Polling](https://github.com/ringcentral/engage-digital-source-sdk/wiki/Polling).
