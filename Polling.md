@@ -1,7 +1,10 @@
 ## Modus operandi
 
 The basic principle of the polling method is to call a defined URL periodically in order to fetch new data from your application and send new data created on our side. This periodic polling ensures that content is synchronized between Engage Digital and your platform, ensuring we offer a coherent and cohesive view of the data to both support agents and clients.
-Currently we will crawl at a rate of about _2 minute_ intervals (but it can take longer between crawls, we only guarantee the minimum amount of time).
+Currently, we will crawl at a rate of about: 
+* _1 minute_ intervals. 
+* _3 minute_ intervals. If there are no implemented 'list' actions. 
+But it can take longer between crawls, we only guarantee the minimum amount of time).
 
 It is designed to allow for changes and progressive implementation of the
 features (see [Workflow](#workflow) below). Thus, you can start by implementing the few basic mandatory actions, which will be enough for us to read the contents (RSS-like functionality). At any time, more functionality can dynamically (without intervention from our side) be added or removed.
