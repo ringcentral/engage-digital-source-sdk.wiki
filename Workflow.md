@@ -5,7 +5,7 @@ The SDK source offers two working types:
 1. [[Polling]]&nbsp;(not mandatory)
 2. [[Send API|Send-API]] (not mandatory)
 
-Polling is the basic principle. If the synchronisation fails, you will not be able to send or receive messages.
+If the Polling synchronisation fails, you will not be able to send or receive messages.
 
 Send API allow to send `actions` in realtime. You gain in responsiveness and you do not have to wait the polling request to import messages in RCED console.
 
