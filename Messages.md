@@ -36,6 +36,6 @@ When we post a message, we'll send the following attributes:
 |     format     |  string  | Example: "text"                                                                |
 | in_reply_to_id |  String  |                                                                                |
 | sender_name    |  String  |Example: "Jane from RingCentral"                              |
-| structured_content | Hash | _**Optional.**_ Example: [Structured contents](https://github.com/ringcentral/engage-digital-source-sdk/wiki/Structured-content)                                                                                            |	
+| structured_content | Hash | _**Optional.**_ Example: [Structured contents](https://github.com/ringcentral/engage-digital-source-sdk/wiki/Structured-contents)                                                                                            |	
 |   thread_id    |  String  | Unless the `messages.unthreaded` option is set                                 |
 |   updated_at   | DateTime | Example: `2012-10-01T17:18:40Z`                                                |
