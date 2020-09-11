@@ -81,7 +81,7 @@ This is the **default** format when format is not specified in the options.
 
 ## view.messaging
 
-Enable the messaging view in Engage Digital. Can be used with **only with one resource enabled** (messages or private_messages) and with **text only**.
+Enable the messaging view in Engage Digital. Can be used with **only with one resource enabled** (messages or private_messages) and with **text only**. Must be implemented if structured contents support is required.
 
 ## messages.attachments
 
