@@ -22,6 +22,7 @@ We have split the documentation in a few parts for easy reference.
 - [[Actions]]
 - [[Options]]
 - [[Locales]]
+- [[Structured contents]]
 
 ## Before development
 
