@@ -65,10 +65,13 @@ The following actions are supported by messages / private messages contains stru
 | --- | --- |--- |
 |type|String|Type of the structured content. Must be “rich_link”.
 |url|String|Url of the rich link. Limited to 2048 characters. Should only have http and https schemes.
+|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 |url_text|String|**Optional**. Text that will be displayed instead of the hostname of the URL. Limited to 80 characters.
 |title |String|Title of the rich link. Limited to 350 characters.|
 |subtitle|String|**Optional**. Subtitle of the rich link. Limited to 1000 characters.|
 |attachment_url|String|**Optional**. Link to attachment is used to decorate the template with an image. Should be jpg, jpeg or png. Should be less than 5MB.|
+|attachment_fallback_url|String|**Optional**. Fallback in case the attachment related to the attachment_id doesn’t meet the source requirements. Only jpg, jpeg, png formats. Maximum size of 5 MB|
+
 
 ## Example payload format
 
@@ -93,8 +96,10 @@ The following actions are supported by messages / private messages contains stru
 |title |String|Title of the template. Limited to 350 characters.|
 |subtitle|String|**Optional**. Subtitle of the template. Limited to 1000 characters.|
 |url|String|**Optional**. Allows to redirect to this url when clicking on the image or message of the template. Limited to 2048 characters. Should only have http and https schemes.|
+|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 |url_text|String|**Optional**. Text that will be displayed instead of the hostname of the url. Limited to 80 characters.|
 |attachment_url|String|**Optional**. Link to attachment is used to decorate the template with an image. Should be jpg, jpeg or png. Should be less than 5MB.|
+|attachment_fallback_url|String|**Optional**. Fallback in case the attachment related to the attachment_id doesn’t meet the source requirements. Only jpg, jpeg, png formats. Maximum size of 5 MB|
 |items|Array|List of items representing the buttons presented to the customer. A maximum of 4 items is supported.|
 
 
@@ -106,6 +111,7 @@ The following actions are supported by messages / private messages contains stru
 |title|String|The title of the item. Limited to 80 characters.
 |payload|String|**Optional when the type is “reply”. Ignored when the type is “url”.** Payload that will be returned with the structured response. Limited to 1000 characters.
 |url|String|**Required when the type is “url”. Ignored when the type is “reply”.** Url to which the user will be redirected to when clicking on the item. Limited to 2048 characters. Should only have http and https schemes.|
+|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 
 ## Example payload format
 
@@ -142,8 +148,10 @@ The following actions are supported by messages / private messages contains stru
 |title |String|Title of the template. Limited to 350 characters.|
 |subtitle|String|**Optional**. Subtitle of the template. Limited to 1000 characters.|
 |url|String|**Optional**. Allows to redirect to this url when clicking on the image or message of the template. Limited to 2048 characters.  Should only have http and https schemes.|
+|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 |url_text|String|**Optional**. Text that will be displayed instead of the hostname of the url. This field is only displayed if the url field is present. Limited to 80 characters.|
 |attachment_url|String|**Optional**. Link to attachment is used to decorate the template with an image. Should be jpg, jpeg or png. Should be less than 5MB.|
+|attachment_fallback_url|String|**Optional**. Fallback in case the attachment related to the attachment_id doesn’t meet the source requirements. Only jpg, jpeg, png formats. Maximum size of 5 MB|
 |items|Array|List of items representing the buttons presented to the customer. A maximum of 4 items is supported.|
 
 ### items.items
@@ -154,6 +162,7 @@ The following actions are supported by messages / private messages contains stru
 |title|String|The title of the item. Limited to 80 characters.|
 |payload|String|**Optional when the type is “reply”. Ignored when the type is “url”.** Payload that will be returned with the structured response. Limited to 1000 characters.|
 |url|String|**Required when the type is “url”. Ignored when the type is “reply”.** Url to which the user will be redirected to when clicking on the item. Limited to 2048 characters. Should only have http and https schemes.|
+|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 
 ## Example payload format
 
