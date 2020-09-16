@@ -106,7 +106,6 @@ The following actions are supported by messages / private messages contains stru
 |title|String|The title of the item. Limited to 80 characters.
 |payload|String|**Optional when the type is “reply”. Ignored when the type is “url”.** Payload that will be returned with the structured response. Limited to 1000 characters.
 |url|String|**Required when the type is “url”. Ignored when the type is “reply”.** Url to which the user will be redirected to when clicking on the item. Limited to 2048 characters. Should only have http and https schemes.|
-|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 
 ## Example payload format
 
@@ -155,7 +154,6 @@ The following actions are supported by messages / private messages contains stru
 |title|String|The title of the item. Limited to 80 characters.|
 |payload|String|**Optional when the type is “reply”. Ignored when the type is “url”.** Payload that will be returned with the structured response. Limited to 1000 characters.|
 |url|String|**Required when the type is “url”. Ignored when the type is “reply”.** Url to which the user will be redirected to when clicking on the item. Limited to 2048 characters. Should only have http and https schemes.|
-|url_fallback|String|**Optional**. Fallback in case the url is invalid. Limited to 2048 characters. Only http and https schemes.
 
 ## Example payload format
 
