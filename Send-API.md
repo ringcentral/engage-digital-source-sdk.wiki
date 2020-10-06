@@ -90,6 +90,31 @@ Although we don't show it here for brevity reasons, don't forget that all reques
             <td>422</td>
             <td>A required field is missing in the params object that you provided.</td>
         </tr>
+        <tr>
+            <td>Source doesn't support structured contents</td>
+            <td>422</td>
+            <td>The 'view.messaging' option is not implemented. [[Structured contents]]</td>
+        </tr>
+        <tr>
+            <td>type is required for structured contents</td>
+            <td>422</td>
+            <td>A structured contents type is missing. [[Structured contents]]</td>
+        </tr>
+        <tr>
+            <td>Source doesn't support this type of structured content</td>
+            <td>422</td>
+            <td>A structured contents type is not supported by source. [[Structured contents]]</td>
+        </tr>
+        <tr>
+            <td>structured_content: "attribute_name" must not be empty</td>
+            <td>422</td>
+            <td>A mandatort contents attribute is missing. [[Structured contents]]</td>
+        </tr>
+        <tr>
+            <td>the author must be puppetizable</td>
+            <td>422</td>
+            <td>The author is used for structured contents creation must be puppetizable. [[Structured contents]]</td>
+        </tr>
     </tbody>
 </table>
 
