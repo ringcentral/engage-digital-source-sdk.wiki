@@ -55,6 +55,10 @@ This is the **default** format when format is not specified in the options.
 
 **Note**: JS and CSS are sanitized.
 
+## messages.allow_survey
+
+Allows sending a survey via [Messages](https://github.com/ringcentral/engage-digital-source-sdk/wiki/Messages). Can be used with only messages enabled. 
+
 ## private_messages.text
 
 Allow private messages body to be text formatted.
